@@ -25,5 +25,6 @@ Now you're ready to go.
 
 The current version of the AWS integration is based on an older pre-release of TaPaSCo 2019.10.
 
-Building a AFI
+Building an AFI
 ---------------------
+

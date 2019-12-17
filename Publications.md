@@ -69,12 +69,12 @@ Offloading to Fpga Accelerators.** In *International Conference on
 Application-Specific Systems, Architectures and Processors (Asap)*.
 
 
-[Hofman2016b] Hofmann, Jaco, Jens Korinth, and Andreas Koch. 2016. **A Scalable Latency-Insensitive Architecture for
+[Hofmann2016b] Hofmann, Jaco, Jens Korinth, and Andreas Koch. 2016. **A Scalable Latency-Insensitive Architecture for
 Fpga-Accelerated Semi-Global Matching in Stereo Vision Applications.** In
 *IEEE Proc. International Conference on Reconfigurable Computing and
 Fpgas (Reconfig)*.
 
-[Hofman2016a] Hofmann, Jaco, Jens Korinth, and Andreas Koch. 2016. **A Scalable
+[Hofmann2016a] Hofmann, Jaco, Jens Korinth, and Andreas Koch. 2016. **A Scalable
 High-Performance Hardware Architecture for Real-Time Stereo Vision by
 Semi-Global Matching.** In *IEEE Conference on Computer Vision and
 Pattern Recognition (Cvpr) Workshops*.

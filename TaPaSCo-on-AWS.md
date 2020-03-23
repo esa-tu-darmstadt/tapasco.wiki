@@ -6,7 +6,6 @@ The current status is: _Feature complete, requires cleanup_
 
 Steps to do:
  - Add documentation
- - Rebase on 2019.10
 
 Usage
 =========
@@ -14,16 +13,11 @@ Usage
 You can test TaPaSCo AWS similarly to the regular TaPaSCo experience but you have to build the correct branch:
 ```
 git clone https://github.com/aws/aws-fpga && cd aws-fpga && source hdk_setup.sh
-git clone https://github.com/m-ober/tapasco.git && cd tapasco && git checkout feature/aws
+git clone https://github.com/m-ober/tapasco.git && cd tapasco && git checkout feature/aws && cd ..
 source path/to/vivado/settings64.sh
-mkdir -p build && cd build && source ../setup.sh
-cd ${TAPASCO_HOME_TOOLFLOW}/scala
-./gradlew installDist
 ```
 
-Now you're ready to go.
-
-The current version of the AWS integration is based on an older pre-release of TaPaSCo 2019.10.
+Now you should follow the toolflow installation guidelines found in [Readme.md](https://github.com/esa-tu-darmstadt/tapasco/blob/master/README.md#tapasco-toolflow-setup).
 
 Building an AFI
 ---------------------

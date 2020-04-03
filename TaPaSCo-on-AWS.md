@@ -37,7 +37,7 @@ This tar file has to be uploaded to AWS to generate an AFI.
 ```
 pip3 install awscli --upgrade --user
 aws configure
-afihelper --wait my-bucket-name 19_05_27-182340.axi4mm-aws--counter_64--100.0.tar my-first-afi --description "This is my first AFI"
+afihelper my-bucket-name 19_05_27-182340.axi4mm-aws--counter_64--100.0.tar my-first-afi --description "This is my first AFI"
 ```
 This generates the AFI and makes it available to the FPGA instances.
 
@@ -46,7 +46,9 @@ Runtime Environment
 
 To load the bitstream on the device you have to run
 ```
-sudo fpga-load-local-image -S 0 -I <FpgaImageGlobalId>
+sudo fpga-load-local-image -S 0 -I "<FpgaImageGlobalId>"
 ```
+
+Make sure sourcing the AFI management tools before.
 
 The rest of the steps are the same as using regular TaPaSCo. Load TLKM (`insmod tlkm.ko`) and build any desired host software.

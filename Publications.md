@@ -19,7 +19,7 @@ Reconfigurable Computing and Fpgas (Reconfig)*. IEEE.
 [Ober2019] Ober, Micha, Jaco Hofmann, Lukas Sommer, Lukas Weber, and Andreas Koch.
 2019. **High-Throughput Multi-Threaded Sum-Product Network Inference in
 the Reconfigurable Cloud.** In *Fifth International Workshop on
-Heterogeneous High-Performance Reconfigurable Computing (H2rc)*.
+Heterogeneous High-Performance Reconfigurable Computing (H2RC)*.
 
 ## ThreadPoolComposer, predecessor of TaPaSCo ##
 
@@ -39,11 +39,14 @@ Software Programmers (Fsp)*.
 
 # Publications using TaPaSCo #
 
+[Sommer2020] Sommer, Lukas, Weber, Lukas, Kumm, Martin, and Koch, Andreas. 2020. **Comparison of Arithmetic Number Formats for Inference in Sum-Product Networks on FPGAs.** In *2020 IEEE 28th Annual International Symposium on Field-Programmable Custom Computing Machines (FCCM).*
+
+[Weber2019] Weber, Lukas, Sommer, Lukas, Oppermann, Julian, Molina, Alejandro, Kersting, Kristian, and Koch, Andreas. 2019. **Resource-Efficient Logarithmic Number Scale Arithmetic for SPN Inference on FPGAs.** *In International Conference on Field-Programmable Technology (FPT).*
+
 [Oppermann2019] Oppermann, Julian, Melanie Reuter-Oppermann, Lukas Sommer, Andreas Koch,
 and Oliver Sinnen. 2019. **Exact and Practical Modulo Scheduling for
 High-Level Synthesis.** *TRETS* 12 (2): 8:1–8:26.
 https://doi.org/10.1145/3317670.
-
 
 [Sommer2018c] Sommer, Lukas, Julian Oppermann, Alejandro Molina, Carsten Binnig,
 Kristian Kersting, and Andreas Koch. 2018. **Automatic Synthesis of Fpga-Based Accelerators for the

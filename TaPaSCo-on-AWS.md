@@ -1,4 +1,4 @@
-This page is intended to give a short introduction on using TaPaSCo to create hardware designs for the Amazon AWS F1 platform.
+This page is intended to give a short introduction on using TaPaSCo to create hardware designs for the [Amazon EC2 F1 Instances](https://aws.amazon.com/ec2/instance-types/f1/).
 
 # Usage
 

@@ -43,7 +43,9 @@ The tar file has to be uploaded to AWS to generate an AFI. This requires the [AW
 ```sh
 pip3 install awscli --upgrade --user # install AWS CLI
 aws configure # configure credentials
-afihelper my-bucket-name axi4mm-aws--counter_64--100.0.tar my-first-afi --description "This is my first AFI"
+
+afihelper my-bucket-name axi4mm-aws--counter_64--100.0.tar my-first-afi \
+  --description "This is my first AFI"
 ```
 This generates the AFI and makes it available to the FPGA instances. Note this step can take some time (1-2 hours), as the uploaded design is automatically verified by AWS.
 

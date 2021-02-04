@@ -7,6 +7,10 @@ Tapasco Open-Source Toolflow for the Automated Composition of Task-Based
 Parallel Reconfigurable Computing Systems.** In *International Symposium
 on Applied Reconfigurable Computing (Arc)*.
 
+[Heinz2020] Heinz, Carsten, Jaco Hofmann, Lukas Sommer, and Andreas Koch. 2020. 
+**Improving Job Launch Rates in the TaPaSCo FPGA Middleware by Hardware/Software-Co-Design.**
+ In *2020 IEEE/ACM International Workshop on Runtime and Operating Systems for Supercomputers (ROSS)*.
+
 ## TaPaSCo support for RISC-V soft-cores ##
 
 [Heinz2019] Heinz, Carsten, Yannick Lavan, Jaco Hofmann, and Andreas Koch. 2019. **A
@@ -38,6 +42,8 @@ Software Programmers (Fsp)*.
 
 
 # Publications using TaPaSCo #
+
+[Spang2021] Spang, Christoph, Yannick Lavan, Marco Hartmann, Florian Meisel, and Andreas Koch. 2021. **DExIE - An IoT-Class Hardware Monitor for Real-Time Fine-Grained Control-Flow Integrity.** In *Workshop on Design and Architectures for Signal and Image Processing (DASIP).*
 
 [Sommer2020] Sommer, Lukas, Weber, Lukas, Kumm, Martin, and Koch, Andreas. 2020. **Comparison of Arithmetic Number Formats for Inference in Sum-Product Networks on FPGAs.** In *2020 IEEE 28th Annual International Symposium on Field-Programmable Custom Computing Machines (FCCM).*
 

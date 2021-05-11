@@ -2,14 +2,16 @@
 
 ## Core TaPaSCo ##
 
-[Korinth2019] Korinth, Jens, Jaco Hofmann, Carsten Heinz, and Andreas Koch. 2019. **The
-Tapasco Open-Source Toolflow for the Automated Composition of Task-Based
-Parallel Reconfigurable Computing Systems.** In *International Symposium
-on Applied Reconfigurable Computing (Arc)*.
+[Heinz2021] Heinz, C., Hofmann, J., Korinth, J., Sommer, L., Weber, L., and Koch, A. 2021. **The TaPaSCo Open-Source Toolflow.** In *Journal of Signal Processing Systems*.
 
 [Heinz2020] Heinz, Carsten, Jaco Hofmann, Lukas Sommer, and Andreas Koch. 2020. 
 **Improving Job Launch Rates in the TaPaSCo FPGA Middleware by Hardware/Software-Co-Design.**
  In *2020 IEEE/ACM International Workshop on Runtime and Operating Systems for Supercomputers (ROSS)*.
+
+[Korinth2019] Korinth, Jens, Jaco Hofmann, Carsten Heinz, and Andreas Koch. 2019. **The
+Tapasco Open-Source Toolflow for the Automated Composition of Task-Based
+Parallel Reconfigurable Computing Systems.** In *International Symposium
+on Applied Reconfigurable Computing (Arc)*.
 
 ## TaPaSCo support for RISC-V soft-cores ##
 

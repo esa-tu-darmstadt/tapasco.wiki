@@ -48,6 +48,8 @@ Software Programmers (Fsp)*.
 # Publications using TaPaSCo #
 [Wirth2021] Wirth, Johannes, Jaco Hofmann, Lasse Thostrup, Andreas Koch and Carsten Binnig. 2021. **Exploiting 3D Memory for Accelerated In-Network Processing of Hash Joins in Distributed Databases.** In *Applied Reconfigurable Computing. Architectures, Tools, and Applications (ARC).*
 
+[Kruppe2021] Hanna Kruppe, Lukas Sommer, Lukas Weber, Julian Oppermann, Cristian Axenie and Andreas Koch. 2021. **Efficient Operator Sharing Modulo Scheduling for Sum-Product Network Inference on FPGAs.** In *Intl. Conf. on Embedded Computer Systems: Architectures, MOdeling and Simulation (SAMOS).*
+
 [Spang2021] Spang, Christoph, Yannick Lavan, Marco Hartmann, Florian Meisel, and Andreas Koch. 2021. **DExIE - An IoT-Class Hardware Monitor for Real-Time Fine-Grained Control-Flow Integrity.** In *Workshop on Design and Architectures for Signal and Image Processing (DASIP).*
 
 [Sommer2020] Sommer, Lukas, Weber, Lukas, Kumm, Martin, and Koch, Andreas. 2020. **Comparison of Arithmetic Number Formats for Inference in Sum-Product Networks on FPGAs.** In *2020 IEEE 28th Annual International Symposium on Field-Programmable Custom Computing Machines (FCCM).*

@@ -2,11 +2,13 @@
 
 ## Core TaPaSCo ##
 
-[Heinz2021] Heinz, C., Hofmann, J., Korinth, J., Sommer, L., Weber, L., and Koch, A. 2021. **The TaPaSCo Open-Source Toolflow.** In *Journal of Signal Processing Systems*.
+[Heinz2021a] Heinz, C., Hofmann, J., Korinth, J., Sommer, L., Weber, L., and Koch, A. 2021. **The TaPaSCo Open-Source Toolflow.** In *Journal of Signal Processing Systems*.
 
 [Heinz2020] Heinz, Carsten, Jaco Hofmann, Lukas Sommer, and Andreas Koch. 2020. 
 **Improving Job Launch Rates in the TaPaSCo FPGA Middleware by Hardware/Software-Co-Design.**
  In *2020 IEEE/ACM International Workshop on Runtime and Operating Systems for Supercomputers (ROSS)*.
+
+[Heinz2021b] Heinz, Carsten, and Andreas Koch. 2021 **Supporting On-Chip Dynamic Parallelism for Task-Based Hardware Accelerators.** In *Applied Reconfigurable Computing. Architectures, Tools, and Applications (ARC)*.
 
 [Korinth2019] Korinth, Jens, Jaco Hofmann, Carsten Heinz, and Andreas Koch. 2019. **The
 Tapasco Open-Source Toolflow for the Automated Composition of Task-Based
@@ -44,6 +46,7 @@ Software Programmers (Fsp)*.
 
 
 # Publications using TaPaSCo #
+[Wirth2021] Wirth, Johannes, Jaco Hofmann, Lasse Thostrup, Andreas Koch and Carsten Binnig. 2021. **Exploiting 3D Memory for Accelerated In-Network Processing of Hash Joins in Distributed Databases.** In *Applied Reconfigurable Computing. Architectures, Tools, and Applications (ARC).*
 
 [Spang2021] Spang, Christoph, Yannick Lavan, Marco Hartmann, Florian Meisel, and Andreas Koch. 2021. **DExIE - An IoT-Class Hardware Monitor for Real-Time Fine-Grained Control-Flow Integrity.** In *Workshop on Design and Architectures for Signal and Image Processing (DASIP).*
 

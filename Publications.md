@@ -46,6 +46,8 @@ Software Programmers (Fsp)*.
 
 
 # Publications using TaPaSCo #
+[Heinz2022] Carsten Heinz, and Andreas Koch. 2022. **On-Chip and Distributed Dynamic Parallelism for Task-based Hardware Accelerators**. In *Journal of Signal Processsing Systems (JSPS).*
+
 [Spang2022] Christoph Spang, Yannick Lavan, Marco Hartmann, and Andreas Koch. 2022. **DExIE - An IoT-Class Hardware Monitor for Real-Time Fine-Grained Control-Flow Integrity**. In *Journal of Signal Processsing Systems (JSPS).*
 
 [Kalkhof2021] Torben Kalkhof, and Andreas Koch. 2021. **Efficient Physical Page Migrations in Shared Virtual Memory Reconfigurable Computing Systems.** In *International Conference on Field-Programmable Technology (ICFPT).* https://doi.org/10.1109/ICFPT52863.2021.9609831

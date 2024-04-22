@@ -46,6 +46,9 @@ Software Programmers (Fsp)*.
 
 
 # Publications using TaPaSCo #
+
+[Kalkhof2024] Torben Kalkhof, Carsten Heinz, and Andrease Koch. 2024. **Enabling FPGA and AI Engine Tasks in the HPX Programming Framework for Heterogeneous High-Performance Computing**. In *Applied Reconfigurable Computing. Architectures, Tools, and Applications (ARC).*
+
 [Kalkhof2022] Torben Kalkhof, and Andreas Koch. 2022. **Direct Device-to-Device Physical Page Migrations in Multi-FPGA Shared Virtual Memory Systems**. In *32nd International Conference on Field-Programmable Logic and Applications (FPL).*
 
 [Heinz2022] Carsten Heinz, and Andreas Koch. 2022. **On-Chip and Distributed Dynamic Parallelism for Task-based Hardware Accelerators**. In *Journal of Signal Processsing Systems (JSPS).*

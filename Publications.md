@@ -2,22 +2,24 @@
 
 ## Core TaPaSCo ##
 
-[Heinz2021a] Heinz, C., Hofmann, J., Korinth, J., Sommer, L., Weber, L., and Koch, A. 2021. **The TaPaSCo Open-Source Toolflow.** In *Journal of Signal Processing Systems*.
+[Heinz2024] Carsten Heinz, Torben Kalkhof, Yannick Lavan, and Andreas Koch. 2024. **TaPaSCo-AIE: An Open-Source Framework for Streaming-based Heterogeneous Acceleration using AMD AI Engines.** In *2024 IEEE International Parallel and Distributed Processing Symposium Workshops (IPDPSW)*.
 
-[Heinz2020] Heinz, Carsten, Jaco Hofmann, Lukas Sommer, and Andreas Koch. 2020. 
+[Heinz2021a] Carsten Heinz, Jaco Hofmann, Jens Korinth, Lukas Sommer, Lukas Weber, and Andreas Koch. 2021. **The TaPaSCo Open-Source Toolflow.** In *Journal of Signal Processing Systems*.
+
+[Heinz2020] Carsten Heinz, Jaco Hofmann, Lukas Sommer, and Andreas Koch. 2020. 
 **Improving Job Launch Rates in the TaPaSCo FPGA Middleware by Hardware/Software-Co-Design.**
  In *2020 IEEE/ACM International Workshop on Runtime and Operating Systems for Supercomputers (ROSS)*.
 
-[Heinz2021b] Heinz, Carsten, and Andreas Koch. 2021 **Supporting On-Chip Dynamic Parallelism for Task-Based Hardware Accelerators.** In *Applied Reconfigurable Computing. Architectures, Tools, and Applications (ARC)*.
+[Heinz2021b] Carsten Heinz, and Andreas Koch. 2021 **Supporting On-Chip Dynamic Parallelism for Task-Based Hardware Accelerators.** In *Applied Reconfigurable Computing. Architectures, Tools, and Applications (ARC)*.
 
-[Korinth2019] Korinth, Jens, Jaco Hofmann, Carsten Heinz, and Andreas Koch. 2019. **The
+[Korinth2019] Jens Korinth, Jaco Hofmann, Carsten Heinz, and Andreas Koch. 2019. **The
 Tapasco Open-Source Toolflow for the Automated Composition of Task-Based
 Parallel Reconfigurable Computing Systems.** In *International Symposium
 on Applied Reconfigurable Computing (Arc)*.
 
 ## TaPaSCo support for RISC-V soft-cores ##
 
-[Heinz2019] Heinz, Carsten, Yannick Lavan, Jaco Hofmann, and Andreas Koch. 2019. **A
+[Heinz2019] Carsten Heinz, Yannick Lavan, Jaco Hofmann, and Andreas Koch. 2019. **A
 Catalog and in-Hardware Evaluation of Open-Source Drop-in Compatible
 Risc-V Softcore Processors.** In *IEEE Proc. International Conference on
 Reconfigurable Computing and Fpgas (Reconfig)*. IEEE.
@@ -47,7 +49,11 @@ Software Programmers (Fsp)*.
 
 # Publications using TaPaSCo #
 
+[Tamimi2024] Sajjad Tamimi, Arthur Bernhardt, Florian Stock, Ilia Petrov and Andreas Koch. 2024. **DANSEN: Database Acceleration on Native Computational Storage by Exploiting NDP**. In *ACM Trans. Reconfigurable Technol. Syst. (TRETS).**
+
 [Kalkhof2024] Torben Kalkhof, Carsten Heinz, and Andrease Koch. 2024. **Enabling FPGA and AI Engine Tasks in the HPX Programming Framework for Heterogeneous High-Performance Computing**. In *Applied Reconfigurable Computing. Architectures, Tools, and Applications (ARC).*
+
+[Tamimi2023] Sajjad Tamimi, Florian Stock, Arthur Bernhardt, Ilia Petrov and Andreas Koch. 2023. **NVMulator: A Configurable Open-Source Non-volatile Memory Emulator for FPGAs**. In *Applied Reconfigurable Computing. Architectures, Tools, and Applications (ARC).*
 
 [Kalkhof2022] Torben Kalkhof, and Andreas Koch. 2022. **Direct Device-to-Device Physical Page Migrations in Multi-FPGA Shared Virtual Memory Systems**. In *32nd International Conference on Field-Programmable Logic and Applications (FPL).*
 
